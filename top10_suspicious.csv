@@ -1,0 +1,9 @@
+event,count,source
+4703,12,win
+A process has exited,10,win
+A new process has been created,9,win
+An account was successfully logged on,3,win
+A handle to an object was requested,1,win
+google.com,1,dns
+ajd92jd9d.com,1,dns
+c2.maliciousdomain.com,1,dns
